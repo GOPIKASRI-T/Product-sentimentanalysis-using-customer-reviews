@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.spark-link {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.spark-link a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.run-btn {
+    padding: 12px 25px;
+    background: #667eea;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.run-btn:hover {
+    background: #5a67d8;
+}
+
+.chart-box {
+    margin-top: 40px;
+}
